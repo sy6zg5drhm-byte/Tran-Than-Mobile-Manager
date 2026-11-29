@@ -1,4 +1,4 @@
-const CACHE='tt-mobile-v93-rc1',FILES=['./','index.html','style.css','db.js','app.js','rev.js','sync.js','storage92.js','v6.js','v8.js','v81.js','v84.js','v91.js','v93.js','logo.png','icon-192.png','icon-512.png','manifest.webmanifest'];
-self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
+const CACHE='tt-mobile-v931-rc1',FILES=['./','index.html','style.css','db.js','app.js','rev.js','sync.js','storage92.js','v6.js','v8.js','v81.js','v84.js','v91.js','v93.js','logo.png','icon-192.png','icon-512.png','manifest.webmanifest'];
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('tt-mobile-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return;e.respondWith(caches.match(e.request).then(c=>c||fetch(e.request).catch(err=>{if(e.request.mode==='navigate')return caches.match('index.html');throw err}))) });
