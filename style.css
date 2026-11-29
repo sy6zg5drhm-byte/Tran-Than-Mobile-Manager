@@ -33,7 +33,7 @@ label{font-size:14px;font-weight:500;color:var(--mut);display:block;margin-botto
 #lock{position:fixed;inset:0;z-index:50;background:var(--navy);display:flex;align-items:center;justify-content:center;padding:20px;overflow:auto}#lock[hidden]{display:none}
 .lbox{width:100%;max-width:380px;background:var(--card);border-radius:22px;padding:26px 22px;text-align:center}.lbox h1{font-size:24px;letter-spacing:-.02em;margin:10px 0 4px}.lbox p{color:var(--mut);font-size:14.5px;margin-bottom:16px}.lbox input{text-align:center}.lbox button{width:100%;margin-bottom:8px}
 .logo{width:60px;height:60px;border-radius:18px;background:var(--navy);color:#fff;display:grid;place-items:center;margin:0 auto}
-@media(prefers-reduced-motion:no-preference){#view>*{animation:f .15s ease-out}@keyframes f{from{opacity:.5}}}
+
 
 .logo-s{font-style:normal;font-weight:800;font-size:13px;letter-spacing:.02em;background:#fff;color:var(--navy);border-radius:8px;padding:3px 6px;margin-right:9px}
 .hero{display:block;width:100%;text-align:left;background:var(--navy);color:#fff;border:0;border-radius:20px;padding:20px;margin-bottom:16px;min-height:0;box-shadow:0 6px 18px rgba(34,58,94,.25)}.hero span{color:#9FC0E3;font-size:15px;font-weight:500;display:block}.hero b{display:block;font-size:36px;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin:2px 0}.hero small{color:#D0E1F2;font-weight:400;font-size:14px}
@@ -58,3 +58,5 @@ button,.btn{min-height:44px;font-size:15px;padding:0 14px}input,select,textarea{
 
 /* Compact photo actions adapted from donor layout */
 .photo-btns{margin-bottom:6px}.photo-choice{flex:1;cursor:pointer;min-height:44px;gap:6px;font-weight:600}#v6preview{min-height:72px;display:flex;align-items:center;justify-content:center;background:var(--bg);border:1px dashed var(--line);border-radius:12px}#v6preview:empty:before{content:"Chưa có ảnh";color:var(--mut);font-size:13px}#v6preview .v6photo{width:100%;height:150px;object-fit:contain;margin:0}#nav button{min-width:0;font-size:10px}#nav button.on svg{padding:4px 8px}
+
+#view>*{animation:none!important} #sync-update932{display:block;margin:8px auto;max-width:95%;font-size:13px} #sync-update932[hidden]{display:none!important}
